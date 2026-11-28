@@ -66,7 +66,7 @@ Status legend: 🟢 built & in use · 🟡 iterating · 🔬 research · ⏸ pau
 ## Certifications & learning
 - **ESD Academy — SOC Analyst track** (RNCP block) · badge exam **December 2026**
 - **Cisco NetAcad — CCNA** (in progress)
-- **TryHackMe** — top 1 %, Pre Security & Cyber Security 101 paths
+- **[TryHackMe](https://tryhackme.com/p/Crypteon)** — top 1 %, Pre Security & Cyber Security 101 paths
 - Tools: Linux (daily), Splunk, Wireshark, Snort, Nmap, Burp Suite, Git, AWS, Docker
 
 ## Looking for
