@@ -75,3 +75,5 @@ Remote roles in **AI evaluation / AI red teaming**, **AI automation operations**
 📫 Contact via LinkedIn: linkedin.com/in/anouar-sebbaha-0685252a4
 
 <sub>Projects are described, not published: source code, architectures, parameters and results stay private.</sub>
+
+<p align="right"><img src="https://komarev.com/ghpvc/?username=sebanouar&label=Profile%20views&color=lightgrey&style=flat-square" alt="Profile views" /></p>
